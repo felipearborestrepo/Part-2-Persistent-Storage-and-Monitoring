@@ -87,8 +87,6 @@ kubectl port-forward -n monitoring svc/monitoring-grafana 3000:80
 ## Step 7: Watch the ai-lab workloads
 The dashboard **Kubernetes / Compute Resources / Namespace (Pods)**, filtered to `ai-lab`, shows live CPU and memory for the Ollama pod and all 3 web pods.
 
-<img width="693" height="535" alt="Screenshot 2026-12-17 at 17 22 30" src="https://github.com/user-attachments/assets/ae7b18d5-c379-422f-b8f2-ebbdd48d857b" />
-
 The **CPU Quota** table compares each pod's real usage with what it requested and its limit:
 
 <img width="1113" height="487" alt="Screenshot 2026-12-17 at 17 25 46" src="https://github.com/user-attachments/assets/31c24c4b-a49b-4633-96db-1983ec22881e" />
